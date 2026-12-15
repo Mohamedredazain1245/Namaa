@@ -1,4 +1,4 @@
-var V="nama-v2",F=["./","manager.html","observer.html","style.css","app.js","zones.js","config.js","logo.jpg","logo-icon.png","manager.webmanifest","observer.webmanifest"];
+var V="nama-v3",F=["./","manager.html","observer.html","style.css","app.js","zones.js","config.js","logo.jpg","logo-icon.png","manager.webmanifest","observer.webmanifest"];
 self.addEventListener("install",function(e){e.waitUntil(caches.open(V).then(function(c){return c.addAll(F)}));self.skipWaiting()});
 self.addEventListener("activate",function(e){e.waitUntil(caches.keys().then(function(k){return Promise.all(k.filter(function(x){return x!==V}).map(function(x){return caches.delete(x)}))}));self.clients.claim()});
 self.addEventListener("fetch",function(e){var u=new URL(e.request.url);if(e.request.method!=="GET"||u.origin!==location.origin)return;
