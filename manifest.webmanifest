@@ -1,0 +1,27 @@
+{
+ "id": "./index.html",
+ "name": "نما البلاد – الرصد",
+ "short_name": "نما البلاد",
+ "start_url": "./index.html",
+ "scope": "./",
+ "display": "standalone",
+ "orientation": "portrait",
+ "dir": "rtl",
+ "lang": "ar",
+ "background_color": "#f5f7fa",
+ "theme_color": "#0f2f52",
+ "icons": [
+  {
+   "src": "icon-mgr-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any maskable"
+  },
+  {
+   "src": "icon-mgr-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any maskable"
+  }
+ ]
+}
